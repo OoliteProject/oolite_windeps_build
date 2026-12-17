@@ -137,7 +137,7 @@ if ! unzip -o -q "${TMP_ZIP}" gitversion.exe -d "${DEST_DIR}"; then
 fi
 rm -f "${TMP_ZIP}"
 chmod +x "${DEST_DIR}/gitversion.exe"
-if ! gitversion -version; then
+if ! gitversion -v; then
     echo "❌ Could not install gitversion!" >&2
     exit 1
 fi
